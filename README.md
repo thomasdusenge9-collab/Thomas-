@@ -1,2 +1,2 @@
-# Thomas-
+painting 
 building AI course project
